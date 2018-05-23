@@ -1,3 +1,3 @@
 Welcome to the realtimeprostetic wiki!
 
-![flowchart](https://scontent-atl3-1.xx.fbcdn.net/v/t1.0-9/33194622_10156261747688815_5035862344404566016_n.jpg?_nc_cat=0&oh=de031479329a845c53fe80805002eb76&oe=5B8DA223)
+![flowchart](https://scontent-atl3-1.xx.fbcdn.net/v/t1.0-9/33081689_10156261779718815_7305003187331661824_o.jpg?_nc_cat=0&oh=fe66ce97c88dc85bba38cc3d7354dac3&oe=5B7CA593)
