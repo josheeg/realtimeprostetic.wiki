@@ -1,3 +1,3 @@
 Welcome to the realtimeprostetic wiki!
 
-![flowchart](realtimeprostetic/electrodeflow.png)
+![flowchart](https://github.com/josheeg/realtimeprostetic/electrodeflow.png)
